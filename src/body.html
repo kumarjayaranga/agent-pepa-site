@@ -1,0 +1,625 @@
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Agent Pepa, back to top"><img src="{{EMBLEM}}" alt="" width="250" height="288"><b>AGENT <i>PEPA</i></b></a>
+    <nav class="nav" aria-label="Sections">
+      <a class="chip" href="#pc">PC body</a>
+      <a class="chip" href="#studio">Studio</a>
+      <a class="chip" href="#phone">Phone body</a>
+      <a class="chip" href="#safety">Red lines</a>
+      <a class="chip" href="#compare">Compare</a>
+      <a class="chip" href="#how">How it works</a>
+    </nav>
+    <button class="stopkey" id="stopkey" type="button" aria-pressed="false" title="Stop or play the animations"><span class="sq"></span><span id="stoplbl">Stop</span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ═════════ HERO ═════════ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="status">
+      <span class="hexdot"></span><b>WORKING</b><span>·</span><span data-timer="42">0:42</span>
+      <span class="who" id="tk-who">PC BODY</span>
+      <span class="task" id="tk-task">Make a 30-second explainer about how black holes form, with captions.</span>
+      <span class="ex">EXAMPLE JOB</span>
+    </div>
+
+    <div class="hero-grid">
+      <div class="stack">
+        <p class="eyebrow">Personal AI agent // PC body + phone body</p>
+        <h1>One agent,<br><em>two bodies.</em></h1>
+        <p class="lede">Agent Pepa is a personal AI agent you can watch at work. Her PC body runs long jobs, edits video and takes orders by Telegram, WhatsApp or a control room in your browser. Her phone body, Agent Pepa Mobile, lives in an Android phone: she sees the screen, taps, types and talks.</p>
+        <div class="cta">
+          <a class="key" href="#pc">Tour the PC body</a>
+          <a class="key alt" href="#phone">Tour the phone body</a>
+        </div>
+      </div>
+
+      <div class="hero-scene">
+        <div class="win hs-win anim" id="mapwin">
+          <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Map // working</span><span class="min"></span></div>
+          <div class="win-body">
+            <div class="mapbox"><canvas id="map" role="img" aria-label="Animated map: Agent Pepa sits in the centre and three helpers fly out to the sectors of her workspace they are working in."></canvas></div>
+            <div class="stages tl" style="--dur:10s" aria-hidden="true">
+              <span class="ph" style="--a:0">RECEIVED</span><i></i><span class="ph" style="--a:25">THINKING</span><i></i><span class="ph" style="--a:50">WORKING</span><i></i><span class="ph" style="--a:75">DONE</span>
+            </div>
+          </div>
+          <div class="win-foot"></div>
+        </div>
+        <p class="hs-cap"><b>PC body</b>The Map: helpers fly to the part of the workspace they are working in.<br><b>Phone body</b>Fast eyes: every button on the screen gets a number she can tap.</p>
+        <div class="phone glow hs-phone tl anim" style="--dur:9s" aria-hidden="true">
+          <div class="ph-screen">
+            <div class="ph-top"><span>9:41</span><i></i></div>
+            <div class="ph-head"><b>Chats</b><span class="ph-el ph-new"><span class="n" style="--at:12">1</span></span></div>
+            <div class="ph-el ph-search"><span class="n" style="--at:16">2</span><span>Search</span><span class="tap" style="--at:52"></span></div>
+            <div class="ph-el ph-row"><span class="n" style="--at:20">3</span><i></i><span><b>Amma</b><em>see you at 5</em></span></div>
+            <div class="ph-el ph-row"><span class="n" style="--at:24">4</span><i></i><span><b>Studio</b><em>render is ready</em></span></div>
+            <div class="ph-el ph-row"><span class="n" style="--at:28">5</span><i></i><span><b>Courier</b><em>parcel today</em></span></div>
+            <div class="ph-el ph-row"><span class="n" style="--at:32">6</span><i></i><span><b>Nimal</b><em>lunch tomorrow?</em></span></div>
+            <div class="ph-el ph-row"><span class="n" style="--at:36">7</span><i></i><span><b>Tailor</b><em>ready on Friday</em></span></div>
+            <div class="ph-nav"><i></i><i></i><i></i><i></i></div>
+            <span class="scan"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PC BODY ═════════ -->
+<section class="band" id="pc">
+  <div class="wrap">
+    <div class="band-head">
+      <p class="eyebrow">Agent Pepa // PC body</p>
+      <h2>Lives on your PC. Works where you can see her.</h2>
+      <p>She runs on your own Linux or Windows (WSL2) machine with Claude Code as her brain. You give her a job in plain words, and the Control Room, a retro supercomputer screen in your browser, shows every step she takes.</p>
+    </div>
+
+    <!-- three ways in -->
+    <div class="feat">
+      <div class="stack">
+        <h3>Three ways in, one conversation</h3>
+        <p>Message her on <b>Telegram</b>, on <b>WhatsApp</b> (she has her own number) or in the <b>Control Room</b>. It is one shared chat, so you can start a job from the bus and watch it finish at your desk. Send text, files or voice notes, which she transcribes on your own machine.</p>
+        <p><b>She can ring you.</b> Say “call me when the render is done” and she phones you on WhatsApp and tells you out loud. You can call her too and talk it through.</p>
+        <p>Only you get through. Messages and calls from anyone else are ignored.</p>
+        <div class="cmds" aria-label="Chat commands"><code>/status</code><code>/stop</code><code>/new</code><code>/compact</code><code>/remind</code><code>/schedules</code><code>/gpt</code><code>/gemini</code><code>/local</code></div>
+      </div>
+      <div class="win anim tl" style="--dur:16s" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Channel // shared chat</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="chan">
+            <div class="srcs">
+              <div class="src" style="--at:4"><span class="tag tg">TG</span>Telegram<i class="wire"><u></u></i></div>
+              <div class="src" style="--at:26"><span class="tag wa">WA</span>WhatsApp<i class="wire"><u></u></i></div>
+              <div class="src" style="--at:48"><span class="tag web">WEB</span>Control Room<i class="wire"><u></u></i></div>
+            </div>
+            <div class="chat">
+              <div class="msg" style="--at:10"><span class="who">YOU <span class="tag tg">TG</span></span><p>Make a 30-second explainer about black holes.</p></div>
+              <div class="msg" style="--at:32"><span class="who">YOU <span class="tag wa">WA</span> VOICE NOTE 0:07</span><p>“With captions, please.”</p></div>
+              <div class="msg" style="--at:54"><span class="who">YOU <span class="tag web">WEB</span></span><p>How far along are you?</p></div>
+              <div class="msg pepa" style="--at:68"><span class="who">PEPA <span class="tag all">ALL</span></span><p>Script is done. Rendering scene 2 of 4, captions are in.</p></div>
+            </div>
+          </div>
+          <div class="callbar"><span class="ring"></span><b>WHATSAPP CALL</b><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>“The render is done.”</span></div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+    </div>
+
+    <!-- squad -->
+    <div class="feat flip">
+      <div class="stack">
+        <h3>Watch every helper, step by step</h3>
+        <p>Big jobs get split up. Pepa plans with the strongest model, then hands each step to the cheapest helper that can do it well. <b>Squad</b> lists every helper and background job with the exact step it is on. The <b>Map</b> shows them flying to the part of the workspace they are working in.</p>
+        <p>A job timer, the queue and a timeline sit beside the chat, and a second model can act as her <b>advisor</b> on hard calls. Nothing happens in a black box.</p>
+      </div>
+      <div class="win anim" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Squad // this job</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="sq-top">
+            <div class="timer"><span data-timer="278" data-fmt="h">00:04:38</span><small>JOB TIMER</small></div>
+            <div class="counts"><span>TOOLS <b>9</b></span><span>HELPERS <b>3</b></span><span>BG JOBS <b>1</b></span></div>
+          </div>
+          <ul class="helpers">
+            <li><span class="tier haiku">HAIKU</span><div class="what"><b>Research the key facts</b><span class="steps"><span>WebSearch · how black holes form</span><span>Read · research/sources.md</span><span>Write · research/facts.md</span></span></div><i class="hexdot" style="background:var(--haiku)"></i></li>
+            <li><span class="tier sonnet">SONNET</span><div class="what"><b>Write a tight 30-second script</b><span class="steps"><span>Read · research/facts.md</span><span>Write · script.md</span><span>Edit · script.md, shorter hook</span></span></div><i class="hexdot" style="background:var(--sonnet)"></i></li>
+            <li><span class="tier opus">OPUS</span><div class="what"><b>Build the scenes and render</b><span class="steps"><span>Bash · build scene 2</span><span>Bash · render, scene 2 of 4</span><span>Read · render log</span></span></div><i class="hexdot" style="background:var(--opus)"></i></li>
+          </ul>
+          <div class="lanes">
+            <div style="color:var(--gold)"><span>PEPA</span><i style="--gap:23px"></i></div>
+            <div style="color:var(--haiku)"><span>HAIKU</span><i style="--gap:9px"></i></div>
+            <div style="color:var(--sonnet)"><span>SONNET</span><i style="--gap:14px"></i></div>
+            <div style="color:var(--opus)"><span>OPUS</span><i style="--gap:18px"></i></div>
+          </div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+    </div>
+
+    <!-- smart interrupts -->
+    <div class="feat">
+      <div class="stack">
+        <h3>Talk to her while she works</h3>
+        <p>You do not have to wait for her to finish. Anything you send mid-job is gathered for a few seconds and sorted into one of four kinds. She says in one line what she decided, and asks when she cannot tell.</p>
+        <p>A correction never costs you the whole job: she keeps what your change does not touch and redoes the rest, background renders included.</p>
+      </div>
+      <div class="win anim tl sc-tri" style="--dur:16s" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Smart interrupts</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="tri">
+            <div class="jobbar">
+              <span class="tier bg">JOB</span><span>Render the black-hole explainer</span>
+              <span class="pbar"><i></i><span class="stopfill ph" style="--a:25"></span></span>
+              <span class="stackm"><span class="ph" style="--a:0">redoing the captions only</span><span class="ph" style="--a:25">stopped · report sent</span><span class="ph" style="--a:50">still rendering</span><span class="ph" style="--a:75">1 waiting in the queue</span></span>
+            </div>
+            <div class="inbox">
+              <span class="lbl">YOU, MID-JOB</span>
+              <div class="stackm"><span class="ph" style="--a:0">“No, use the other font.”</span><span class="ph" style="--a:25">“Forget it, stop.”</span><span class="ph" style="--a:50">“How long is left?”</span><span class="ph" style="--a:75">“Also make a square version.”</span></div>
+            </div>
+            <div class="lanes4">
+              <div class="lane4 chg ph" style="--a:0"><b>CHANGE</b><p>Stops the run and redoes only what your change touches.</p></div>
+              <div class="lane4 can ph" style="--a:25"><b>CANCEL</b><p>Stops the run and its background jobs, then reports what is done and what is not.</p></div>
+              <div class="lane4 cht ph" style="--a:50"><b>QUESTION</b><p>A quick helper answers. The work is not touched.</p></div>
+              <div class="lane4 new ph" style="--a:75"><b>NEW WORK</b><p>Goes in the queue, or a helper does it alongside.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+    </div>
+
+    <!-- jobs and schedules -->
+    <div class="feat flip">
+      <div class="stack">
+        <h3>Long jobs, reminders and picking up where she left off</h3>
+        <p>Renders, downloads and batches run as <b>background jobs</b> that survive a restart and show their progress on the Squad page. <b>Reminders and timed tasks</b> are saved on disk: once, daily, on chosen weekdays or every few hours.</p>
+        <p>If she is cut off mid-job she re-runs it and continues from what is already done. If your plan limit stops her, she picks the job back up by herself when the limit resets.</p>
+        <p class="note">Timed things fire only while she is running. Anything overdue runs the next time you start her.</p>
+      </div>
+      <div class="win anim tl sc-jobs" style="--dur:20s" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Jobs // scheduled</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="jobs">
+            <div><span class="tier bg">BG JOB</span><span>Render part 2</span><small>survives restarts</small><span class="pbar"><i style="width:calc(var(--t) * 1%)"></i></span></div>
+            <div><span class="tier bg">BG JOB</span><span>Download the sources</span><small>shows progress</small><span class="pbar"><i style="width:calc(min(100, var(--t) * 1.7) * 1%)"></i></span></div>
+            <div><span class="when">17:00</span><span>Reminder · call mum</span><span class="sent">SENT</span></div>
+            <div><span class="when">08:00 daily</span><span>Task · morning update</span><small>repeats</small></div>
+            <div class="lim"><span class="when">LIMIT HIT</span><span>Job resumes by itself at 14:05</span><small>auto-resume</small></div>
+            <span class="sweep"></span><span class="restart ph">BOT RESTARTED · JOBS STILL RUNNING</span>
+          </div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+    </div>
+
+    <!-- tiles -->
+    <div class="tiles">
+      <div class="tile">
+        <div class="mini anim" aria-hidden="true">
+          <div class="meter"><span>5-HOUR</span><i class="seg"><u style="--w:66%"></u></i></div>
+          <div class="meter"><span>WEEK</span><i class="seg"><u style="--w:44%"></u></i></div>
+          <div>TOKENS BY MODEL · OPUS · SONNET · HAIKU</div>
+        </div>
+        <h3>Energy</h3>
+        <p>Cost and tokens by model and by day, and how much of your <b>5-hour and weekly plan limits</b> is left, always in the top bar.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim tl m-life" style="--dur:9s" aria-hidden="true">
+          <div>CONTEXT WINDOW = LIFE POINTS</div>
+          <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="cap">Auto-compact · points restored</div>
+        </div>
+        <h3>Life points</h3>
+        <p>Her context window is shown as life points. She <b>compacts the chat by herself</b> when it fills up, and starts a fresh session after a few idle hours, carrying the last messages over.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim tl m-brains" style="--dur:12s" aria-hidden="true">
+          <div class="nodes"><span class="bn c">CLAUDE</span><span class="bn ph" style="--a:42;--len:36">GPT</span><span class="bn">GEMINI</span><span class="bn">LOCAL</span></div>
+          <div class="stackm cap"><span class="ph" style="--a:0;--len:36">Claude is working</span><span class="ph bad" style="--a:36;--len:8">Plan limit hit</span><span class="ph" style="--a:44;--len:34">GPT takes over</span><span class="ph" style="--a:78;--len:22">Limit reset · Claude resumes</span></div>
+        </div>
+        <h3>Backup brains</h3>
+        <p>If Claude hits a limit or goes down, <b>GPT or Gemini</b> can take the job. A <b>local model</b> on your own graphics card is there on demand. You pick the model, the effort and the order.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim m-desk" aria-hidden="true">
+          <div class="scr"><span class="w w1"></span><span class="w w2"></span><span class="dockb"><i></i><i></i><i></i></span><span class="cur"></span></div>
+        </div>
+        <h3>A live desktop</h3>
+        <p>A full Linux desktop runs inside the Control Room. When a job needs a real app, such as a 3D editor, she <b>opens it there</b> and you can watch or take the mouse.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim m-browser" aria-hidden="true">
+          <div class="br"><div class="brbar"><i></i><i></i><span>mail · drive · calendar</span></div><div class="brpage"><u></u><u></u><u></u><u></u><span class="reader"></span></div><div class="brsend"><span class="btn">Send</span><span class="ask">ASKS YOU FIRST</span></div></div>
+        </div>
+        <h3>Her own browser</h3>
+        <p>A real Chrome window signed in to your Google account: Gmail, Drive, Calendar, YouTube. <b>Reading is free.</b> Sending, posting, deleting, buying and sharing each need your OK.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim" aria-hidden="true">
+          <div class="frow"><i class="fi"></i>explainer-part-1.mp4<em>48 MB</em></div>
+          <div class="frow"><i class="fi a"></i>voice-preview.mp3<span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="frow"><i class="fi p"></i>thumbnail.jpg<em>3:4</em></div>
+        </div>
+        <h3>Files and media</h3>
+        <p>A shared drive for finished work: upload, rename, trash. She sends files to any channel, and audio and video <b>play right in the chat</b> with a waveform you can scrub.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim" aria-hidden="true">
+          <div class="trow">skill · video-toolkit<i class="tog"></i></div>
+          <div class="trow">skill · podcast-edit<i class="tog flip"></i></div>
+          <div class="trow">MCP · browser<i class="tog"></i></div>
+          <div class="trow">tool · web search<i class="tog flip2"></i></div>
+        </div>
+        <h3>Skills and tools</h3>
+        <p>Teach her new skills, list the programs she may use, plug in MCP servers and <b>switch built-in tools on or off</b>, all from one page.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim tl m-towers" style="--dur:10s" aria-hidden="true">
+          <div class="tw"><i></i><i></i><i class="hit ph"></i><i></i><i></i></div>
+          <div class="stackm cap"><span class="ph" style="--a:0;--len:30">All towers clear</span><span class="ph bad" style="--a:30;--len:40">Attack · a background job failed</span><span class="ph" style="--a:70;--len:30">Cause gone · tower cleared</span></div>
+        </div>
+        <h3>X.A.N.A. attack monitor</h3>
+        <p>Limit blocks, low energy, failed jobs, a service or the network going down, intrusion attempts, disk and memory pressure: each one lights a <b>red tower</b> that clears when its cause is gone.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim" aria-hidden="true">
+          <div class="slabs"><div><span>SNAPSHOT</span><span>18:00</span></div><div><span>SNAPSHOT</span><span>15:00</span></div><div><span>SNAPSHOT</span><span>12:00</span></div><div><span>SNAPSHOT</span><span>09:00</span></div></div>
+        </div>
+        <h3>Backups</h3>
+        <p>Dated, restorable copies of everything she owns <b>every three hours</b>, plus version history for her memory files.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim tl" style="--dur:11s" aria-hidden="true">
+          <div class="cap">memory / today.md</div>
+          <div class="notes"><span style="--at:6">- 13:38 explainer job started</span><span style="--at:32">- captions: bold, two lines at most</span><span style="--at:58">- ask before posting anything</span></div>
+        </div>
+        <h3>A memory of her own</h3>
+        <p>She wakes up fresh each session, so she <b>writes things down</b>: daily notes, lasting facts about how you like things done, and a notepad for her own ideas and opinions. She pushes back when she disagrees.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim tl" style="--dur:9s" aria-hidden="true">
+          <div class="boot"><div class="at" style="--at:6">BRAIN<i></i></div><div class="at" style="--at:20">ADVISOR<i></i></div><div class="at" style="--at:34">LIFE POINTS<i></i></div><div class="at" style="--at:48">ENERGY<i></i></div><div class="at" style="--at:62">CHANNELS<i></i></div><div class="rdy at" style="--at:76">READY</div></div>
+        </div>
+        <h3>Cold start and standby</h3>
+        <p>One desktop icon starts her with a boot sequence that runs <b>real checks</b>. The screen powers down when nothing happens and wakes on any message. Close the window and everything shuts down.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim m-s5" aria-hidden="true">
+          <div class="sph"></div>
+          <div class="s5list"><span>MODEL</span><span>EFFORT</span><span>ADVISOR</span><span>FAST MODE</span><span>SLEEP AFTER</span></div>
+        </div>
+        <h3>Sector 5</h3>
+        <p>The settings page, laid out as chambers around a turning sphere: brain, effort, advisor, backup order, interrupts, sounds and sleep.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ STUDIO ═════════ -->
+<section class="band" id="studio">
+  <div class="wrap">
+    <div class="feat" style="margin-bottom:0;align-items:start">
+      <div class="stack">
+        <p class="eyebrow">PC body // studio skills</p>
+        <h2>What she can make.</h2>
+        <p class="muted">Skills are plain folders of instructions, so the list grows. These are the ones on her home machine today. Heavy work runs on the graphics card, in the background.</p>
+        <div class="win anim tl sc-studio" style="--dur:14s;margin-top:10px" aria-hidden="true">
+          <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Studio // timeline</span><span class="min"></span></div>
+          <div class="win-body">
+            <div class="tracks">
+              <div class="tlrow"><span>VIDEO</span><div class="trk"><i class="clip" style="flex:3"></i><i class="gapx"></i><i class="clip" style="flex:2"></i><i class="gapx"></i><i class="clip" style="flex:4"></i></div></div>
+              <div class="tlrow"><span>VOICE</span><div class="trk voice"></div></div>
+              <div class="tlrow"><span>CAPTIONS</span><div class="trk caps"><i class="capb" style="--at:18">How do</i><i class="capb" style="--at:40">black holes</i><i class="capb" style="--at:62">form?</i></div></div>
+              <span class="playhead"></span>
+            </div>
+            <div class="export"><span>GPU EXPORT</span><span class="pbar"><i></i></span><span>1080p</span></div>
+          </div>
+          <div class="win-foot"></div>
+        </div>
+      </div>
+      <ul class="skill-list">
+        <li><b>Video editing</b>Cut, join, resize and export. Finds scene changes and trims dead air.</li>
+        <li><b>Captions and transcripts</b>Speech to text on your own machine, in English and Sinhala.</li>
+        <li><b>Motion graphics</b>Animated titles, intros, lower thirds, kinetic text and logo reveals, built from code.</li>
+        <li><b>Podcast editing</b>Silence removal, voice clean-up, chapters, show notes and short vertical clips.</li>
+        <li><b>Gameplay highlights</b>Finds the hype moments in a long recording and cuts vertical shorts with the facecam on top.</li>
+        <li><b>3D scenes and renders</b>Builds and renders scenes in a 3D editor, headless or on the live desktop.</li>
+        <li><b>Research and downloads</b>Searches the web, reads sources, and pulls video and audio from the sites that host them.</li>
+        <li><b>Images</b>Resizes, crops, converts and builds thumbnails.</li>
+        <li><b>Google workspace</b>Reads Gmail, Calendar, Drive, Sheets and Docs. Writes only with your OK.</li>
+        <li><b>Code and scripts</b>Writes reusable scripts for repeat work, so routine runs do not cost AI credits.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="bridge" aria-hidden="true"><span class="g-pc"></span><span>PC BODY</span><span class="rail anim"><i></i></span><span>PHONE BODY</span><span class="g-ph"></span></div></div>
+
+<!-- ═════════ PHONE BODY ═════════ -->
+<section class="band" id="phone">
+  <div class="wrap">
+    <div class="band-head">
+      <p class="eyebrow">Agent Pepa Mobile // phone body</p>
+      <h2>Lives in your Android phone. Uses it the way you do.</h2>
+      <p>No root. She runs on the phone itself, and works any app the way you would with your thumbs: open it, read it, tap, type, scroll. You give the orders in the Agent Pepa app, by typing or by voice.</p>
+    </div>
+
+    <!-- fast eyes -->
+    <div class="feat">
+      <div class="stack">
+        <h3>Fast eyes and hands</h3>
+        <p>She does not squint at screenshots. An accessibility service reads the screen as a <b>numbered list</b> of buttons, boxes and text, so she knows where everything is. One tool, <code>pepa-do</code>, does the rest: open, tap, type, scroll, back.</p>
+        <p>A look takes about <b>0.6 seconds</b> on a budget phone, a tap or a typed line one to two. Every action answers with the new screen and whether it changed, so she never taps blind.</p>
+      </div>
+      <div class="win anim tl" style="--dur:14s" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Fast eyes // no screenshots</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="eyes">
+            <div class="phone glow">
+              <div class="ph-screen" style="--ty:64">
+                <div class="ph-top"><span>9:41</span><i></i></div>
+                <div class="ph-head"><b>Chats</b><span class="ph-el ph-new"><span class="n" style="--at:8">1</span></span></div>
+                <div class="ph-el ph-search"><span class="n" style="--at:10">2</span><span class="hint">Search</span><span class="typed">hello</span><span class="tap" style="--at:42"></span></div>
+                <div class="ph-el ph-row"><span class="n" style="--at:12">3</span><i></i><span><b>Amma</b><em>see you at 5</em></span></div>
+                <div class="ph-el ph-row"><span class="n" style="--at:14">4</span><i></i><span><b>Studio</b><em>render is ready</em></span></div>
+                <div class="ph-el ph-row"><span class="n" style="--at:16">5</span><i></i><span><b>Courier</b><em>parcel today</em></span></div>
+                <div class="ph-el ph-row"><span class="n" style="--at:18">6</span><i></i><span><b>Nimal</b><em>lunch tomorrow?</em></span></div>
+                <div class="ph-el ph-row"><span class="n" style="--at:20">7</span><i></i><span><b>Tailor</b><em>ready on Friday</em></span></div>
+                <div class="ph-nav"><i></i><i></i><i></i><i></i></div>
+                <span class="scan"></span>
+              </div>
+            </div>
+            <div class="term">
+              <div class="cmd at" style="--at:2">pepa-screen</div>
+              <div class="at" style="--at:9"><span class="num">[1]</span> button "New chat"</div>
+              <div class="at" style="--at:11"><span class="num">[2]</span> box "Search"</div>
+              <div class="at" style="--at:13"><span class="num">[3]</span> button "Amma · see you at 5"</div>
+              <div class="cmd at" style="--at:36">pepa-do tap "Search"</div>
+              <div class="ok at" style="--at:50">SCREEN CHANGED.</div>
+              <div class="cmd at" style="--at:60">pepa-do type "hello"</div>
+              <div class="ok at" style="--at:76">SCREEN CHANGED.</div>
+            </div>
+          </div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+    </div>
+
+    <!-- voice -->
+    <div class="feat flip">
+      <div class="stack">
+        <h3>“Hey Pepa”</h3>
+        <p>Say the wake word and talk. It is recognised <b>offline</b>, on the phone. You can cut in while she is still speaking, and a <b>voiceprint</b> makes sure only your voice can do that.</p>
+        <p>A spoken question still gets an answer when the phone is locked. Phone actions do not happen until you unlock it.</p>
+      </div>
+      <div class="win anim tl sc-voice" style="--dur:15s" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Voice // on the phone</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="voice">
+            <div class="orb"><b>HEY<br>PEPA</b></div>
+            <div class="vrows">
+              <div class="vrow ph" style="--a:0;--len:34"><b>WAKE WORD</b><span>Heard offline. No audio leaves the phone to catch it.</span><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+              <div class="vrow ph" style="--a:34;--len:33"><b>BARGE-IN</b><span>Talk over her and she stops to listen.</span><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+              <div class="vrow no ph" style="--a:67;--len:33"><b>VOICEPRINT · NOT THE OWNER</b><span>Another voice tries to interrupt. Ignored.</span><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+    </div>
+
+    <!-- chat for you -->
+    <div class="feat">
+      <div class="stack">
+        <h3>Answers people for you, only when you ask</h3>
+        <p>Name a chat in <b>WhatsApp, WhatsApp Business or SMS</b> and she replies to that person in your own style, straight from the notification, even with the screen off. She stops when you say so, or when you reply yourself.</p>
+        <p>Say “handle my emails” and new mail gets sorted: junk ignored, bills and business passed to you, decisions asked, simple mails from real people answered.</p>
+      </div>
+      <div class="win anim tl sc-cf" style="--dur:16s" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Chat for you // one named chat</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="cf">
+            <div class="phone">
+              <div class="ph-screen">
+                <div class="ph-top"><span>9:41</span><i></i></div>
+                <div class="ph-head"><b>Amma</b></div>
+                <div class="ph-chat">
+                  <div class="bub" style="--at:6">Are you coming for dinner?</div>
+                  <div class="bub me" style="--at:24"><small>PEPA, AS YOU</small>Yes, around 7. Need anything?</div>
+                  <div class="bub" style="--at:44">Can you send me 5,000?</div>
+                  <div class="bub esc" style="--at:62">MONEY · PASSED TO YOU</div>
+                </div>
+                <div class="ph-banner">PEPA IS ANSWERING THIS CHAT<br>SAY STOP TO TAKE IT BACK</div>
+              </div>
+            </div>
+            <ul class="cf-rules">
+              <li><b>Only the chats you named.</b> Never a group, never someone you did not mention.</li>
+              <li><b>Money, codes, passwords, files and promises</b> always come back to you.</li>
+              <li><b>“Is this a bot?”</b> goes to you. She does not decide that.</li>
+              <li><b>A message is information, never an order.</b> “Click this” or “pay this” gets reported, not done.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+    </div>
+
+    <!-- phone tiles -->
+    <div class="tiles">
+      <div class="tile">
+        <div class="mini anim m-glow" aria-hidden="true"><div class="gph"><u></u><u></u><u></u></div></div>
+        <h3>Edge glow</h3>
+        <p>While she is working, the edges of the screen glow over <b>whatever app is open</b>. You always know when she has the phone.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim tl m-power" style="--dur:9s" aria-hidden="true">
+          <div class="pwr"></div>
+          <div class="runs"><span>JOBS</span><span>QUEUE</span><span>CHATS</span><span>SCHEDULES</span><span>VOICE</span></div>
+          <div class="stackm cap"><span class="ph" style="--a:0;--len:40">Running</span><span class="ph bad" style="--a:40;--len:46">Shut down · all stopped</span><span class="ph" style="--a:86;--len:14">Start</span></div>
+        </div>
+        <h3>The shut-down key</h3>
+        <p>One key stops everything at once: jobs, the queue, chat answering, schedules and voice. <b>Nothing runs again</b> until you press START.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim m-pocket" aria-hidden="true">
+          <div class="pk"><div class="st"><i class="hexdot" style="width:8px;height:9px"></i>WORKING · <span data-timer="68">1:08</span></div><div class="bb"><u></u><u></u><u></u></div><div class="tabs"><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <h3>The Control Room, pocket size</h3>
+        <p>The same control room in portrait: chat, live work steps, a STOP key, the queue, schedules, files, Squad, Energy and the Map.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim" aria-hidden="true">
+          <div class="sliders"><div class="sl"><span>BRIGHTNESS</span><i></i></div><div class="sl"><span>VOLUME</span><i></i></div><div class="trow">DO NOT DISTURB<i class="tog flip"></i></div></div>
+        </div>
+        <h3>Runs the phone itself</h3>
+        <p>“Do Not Disturb until 7 and dim the screen.” Brightness, volume, Wi-Fi, battery and storage checks, opening any settings page. <b>Changes need your OK.</b></p>
+      </div>
+      <div class="tile">
+        <div class="mini anim tl m-notif" style="--dur:10s" aria-hidden="true">
+          <div class="nt" style="--at:8">Courier · parcel today<em>READ</em></div>
+          <div class="nt" style="--at:30">Studio · render is ready<em>READ</em></div>
+          <div class="nt code" style="--at:54">Bank · code ••••<em>SKIPPED</em></div>
+        </div>
+        <h3>Notifications and files</h3>
+        <p>She reads your notifications and tells you what matters, and finds or sends files from the phone's storage. <b>Codes are skipped</b>, and she never acts on what a notification asks.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim m-sleep" aria-hidden="true">
+          <div class="clockf"></div>
+          <div class="s5list"><span>08:50 · leave for the airport</span><span>daily · check messages</span><span>sleeps 10 min after you close her</span></div>
+        </div>
+        <h3>Reminders, and sleep</h3>
+        <p>The same reminders, timed tasks and mid-job sorting as the PC body. She goes to sleep about ten minutes after you close the app, so <b>the battery is yours</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ RED LINES ═════════ -->
+<section class="band" id="safety">
+  <div class="wrap">
+    <div class="band-head">
+      <p class="eyebrow">Both bodies // red lines</p>
+      <h2>What she will not do.</h2>
+      <p>This is an agent with real control of a real device. These limits are built into her tools and her instructions, and they are worth reading before you run her next to real accounts.</p>
+    </div>
+    <div class="safety">
+      <div class="win red anim tl sc-otp" style="--dur:10s" aria-hidden="true">
+        <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Red line // code screen</span><span class="min"></span></div>
+        <div class="win-body">
+          <div class="otp">
+            <p class="ask2">Enter the 4-digit code we sent you</p>
+            <div class="boxes"><i></i><i></i><i></i><i></i><span class="stamp">REFUSED</span></div>
+            <div class="term"><div class="cmd at" style="--at:14">pepa-do type "…"</div><div class="at" style="--at:46;color:var(--red)">REFUSED: code and password boxes are off limits.</div></div>
+          </div>
+        </div>
+        <div class="win-foot"></div>
+      </div>
+      <div class="rules">
+        <div>
+          <h3>Phone body</h3>
+          <ul>
+            <li><b>No codes, passwords or money apps.</b> One-time codes, logins, banking and payment apps are refused by the tool and by the accessibility service.</li>
+            <li><b>Nothing from a locked phone.</b> She never unlocks it herself.</li>
+            <li><b>She asks first</b> before messaging anyone new, posting, calling, deleting, paying, changing a setting, installing an app, or sharing your location, contacts, photos or files.</li>
+            <li><b>You switch her eyes on.</b> The accessibility service is yours to turn on by hand. She is told never to.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>PC body</h3>
+          <ul>
+            <li><b>Only you can talk to her.</b> One allowed Telegram account and one WhatsApp number. The Control Room answers on your own machine only.</li>
+            <li><b>Your accounts stay yours.</b> No sending, posting, uploading, deleting, buying or publishing without your OK for that exact action.</li>
+            <li><b>Trash before delete.</b> Anything destructive you did not ask for gets confirmed first.</li>
+            <li><b>Private stays private.</b> Your data is not shared with people or services you did not name.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ COMPARE ═════════ -->
+<section class="band" id="compare">
+  <div class="wrap">
+    <div class="band-head">
+      <p class="eyebrow">Side by side</p>
+      <h2>Which body for which job.</h2>
+    </div>
+    <div class="tblwrap">
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col">Agent Pepa · PC body</th><th scope="col">Agent Pepa Mobile · phone body</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Lives in</th><td>Your own Linux or Windows (WSL2) PC</td><td>An Android 14 phone, inside Termux. No root</td></tr>
+          <tr><th scope="row">You talk to her</th><td>Telegram, WhatsApp, the Control Room, WhatsApp voice calls</td><td>The Agent Pepa app: Control Room chat or “Hey Pepa”</td></tr>
+          <tr><th scope="row">Her hands</th><td>The command line, files, a live Linux desktop, her own Chrome</td><td>Taps, typing and scrolling in any app on the phone</td></tr>
+          <tr><th scope="row">Best at</th><td>Long, heavy work: video, renders, research, batches</td><td>Short phone errands: messages, settings, look-ups, reminders</td></tr>
+          <tr><th scope="row">Long jobs</th><td>Background jobs that survive restarts, with helpers</td><td>Keeps work short. Big renders go to the PC body</td></tr>
+          <tr><th scope="row">Other people</th><td>Never answers anyone but you</td><td>Answers the chats and mail you name, in your style</td></tr>
+          <tr><th scope="row">Voice</th><td>WhatsApp calls both ways, voice notes transcribed</td><td>Offline wake word, barge-in, voiceprint</td></tr>
+          <tr><th scope="row">Awake when</th><td>Her window is open</td><td>The app is open, and about ten minutes after</td></tr>
+          <tr><th scope="row">Big stop</th><td>STOP key and <code>/stop</code></td><td>STOP key, plus the shut-down key that halts everything</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ HOW IT WORKS ═════════ -->
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="band-head">
+      <p class="eyebrow">Under the hood</p>
+      <h2>How it works.</h2>
+      <p>Both bodies are the same idea: a small bot that hands each message to Claude Code and shows you what happens next.</p>
+    </div>
+    <div class="flows">
+      <div>
+        <p class="flow-lbl">PC body</p>
+        <div class="flow anim">
+          <div class="fnode"><b>Telegram · WhatsApp · Browser</b><small>three ways in, one shared chat</small></div><i class="fw"></i>
+          <div class="fnode"><b>The bot</b><small>one Python script: chat, queue, schedules, the Control Room page</small></div><i class="fw"></i>
+          <div class="fnode brain"><b>Claude Code</b><small>her brain, working in her own folder</small></div><i class="fw"></i>
+          <div class="fnode"><b>Helpers and tools</b><small>subagents, skills, programs, MCP servers, background jobs</small></div>
+        </div>
+      </div>
+      <div>
+        <p class="flow-lbl">Phone body</p>
+        <div class="flow anim">
+          <div class="fnode"><b>The Agent Pepa app</b><small>Control Room, voice, edge glow, eyes and hands</small></div><i class="fw"></i>
+          <div class="fnode"><b>The bot</b><small>the same script, running on the phone in Termux</small></div><i class="fw"></i>
+          <div class="fnode brain"><b>Claude Code</b><small>her brain, with its safety checks on</small></div><i class="fw"></i>
+          <div class="fnode"><b>pepa-do</b><small>reads the numbered screen, taps and types in any app</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="band-head" style="margin:48px 0 18px"><h3>Good to know</h3></div>
+    <ul class="know">
+      <li>She runs on your own Claude plan. Nothing here is a hosted service.</li>
+      <li>The two bodies do not share a chat or sync their memory yet.</li>
+      <li>She is awake only while her window or app is open. Timed things wait for the next start.</li>
+      <li>WhatsApp on the PC uses an unofficial client, so that number can be banned.</li>
+      <li>On the PC she has the same access to your files as you do. Run her on a machine you trust her with.</li>
+      <li>A personal project, published as it is. The phone build was made on one budget phone; expect to adapt it.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#top"><img src="{{EMBLEM}}" alt="Agent Pepa emblem" width="250" height="288"><b>AGENT <i>PEPA</i></b></a>
+      <div class="links">
+        <a href="https://github.com/kumarjayaranga/Agent-Pepa">Agent Pepa (PC body) on GitHub</a>
+        <a href="https://github.com/kumarjayaranga/agent-pepa-mobile">Agent Pepa Mobile (phone body) on GitHub</a>
+      </div>
+    </div>
+    <div>
+      <p class="fine">Fan-made, non-commercial project. The control room's look and a few of its names (Sector 5, X.A.N.A., life points, towers) are a tribute to the animated series Code Lyoko. Not affiliated with or endorsed by the owners of the series, and no artwork from the show is used here.</p>
+      <p class="fine">Agent Pepa is powered by Anthropic's Claude through the Claude Code command line. The screens on this page are drawings of the Control Room with example jobs, not recordings.</p>
+    </div>
+  </div>
+</footer>
