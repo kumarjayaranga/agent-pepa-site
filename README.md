@@ -1,6 +1,7 @@
 # Agent Pepa: the website
 
-The animated site for **Agent Pepa**, a personal AI agent with two bodies: one that lives on your PC
+The animated site for **Agent Pepa**, an open-source personal AI agent by
+[Kumar Jayaranga](https://kumarjayaranga.com). She has two bodies: one that lives on your PC
 ([Agent-Pepa](https://github.com/kumarjayaranga/Agent-Pepa)) and one that lives in an Android phone
 ([agent-pepa-mobile](https://github.com/kumarjayaranga/agent-pepa-mobile)).
 
@@ -13,6 +14,7 @@ Live at **https://pepa.kumarjayaranga.com**
 | File | What it is |
 |---|---|
 | `index.html` | The whole site in one file. This is what gets served. |
+| `robots.txt`, `sitemap.xml` | For search engines. Written by `build.py`. |
 | `src/style.css`, `src/body.html`, `src/app.js` | The source: styles, content and the small script (Map, timers, STOP key). |
 | `src/emblem.webp`, `src/favicon.png` | Agent Pepa's own emblem, inlined into the page at build time. |
 | `build.py` | Puts the source together into `index.html`. Python 3, standard library only. |
