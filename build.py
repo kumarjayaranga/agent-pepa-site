@@ -41,6 +41,7 @@ def main():
     full = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             f'<meta name="description" content="{DESC}">\n'
+            '<meta name="author" content="Kumar Jayaranga">\n'
             f'<link rel="canonical" href="{SITE}">\n'
             '<meta name="theme-color" content="#1c414a">\n'
             '<meta property="og:type" content="website">\n'

@@ -36,6 +36,11 @@ Each scene has one clock, a CSS number `--t` that runs from 0 to 100 through its
 works out its own state from it. Scenes that are off screen pause, the STOP key in the top bar freezes everything,
 and with "reduce motion" switched on the page shows each scene as a finished still.
 
+## Licence
+
+Copyright © 2026 Kumar Jayaranga. Open source under the [MIT licence](LICENSE): use it, change it and share it,
+as long as the copyright notice stays with it.
+
 ## Notes
 
 - Fan-made, non-commercial project. The control room's look and a few of its names (Sector 5, X.A.N.A., life
