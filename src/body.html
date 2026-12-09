@@ -81,6 +81,7 @@
       <div class="stack">
         <h3>Three ways in, one conversation</h3>
         <p>Message her on <b>Telegram</b>, on <b>WhatsApp</b> (she has her own number) or in the <b>Control Room</b>. It is one shared chat, so you can start a job from the bus and watch it finish at your desk. Send text, files or voice notes, which she transcribes on your own machine.</p>
+        <p>In the Control Room the <b>voice key</b> types what you say straight into the box while you keep typing, and every message waits <b>1.5 seconds with a cancel key</b> before it goes.</p>
         <p><b>She can ring you.</b> Say “call me when the render is done” and she phones you on WhatsApp and tells you out loud. You can call her too and talk it through.</p>
         <p>Only you get through. Messages and calls from anyone else are ignored.</p>
         <div class="cmds" aria-label="Chat commands"><code>/status</code><code>/stop</code><code>/new</code><code>/compact</code><code>/remind</code><code>/schedules</code><code>/gpt</code><code>/gemini</code><code>/local</code></div>
@@ -143,6 +144,7 @@
         <h3>Talk to her while she works</h3>
         <p>You do not have to wait for her to finish. Anything you send mid-job is gathered for a few seconds and sorted into one of four kinds. She says in one line what she decided, and asks when she cannot tell.</p>
         <p>A correction never costs you the whole job: she keeps what your change does not touch and redoes the rest, background renders included.</p>
+        <p>Ask <b>“what is this?”</b> and she looks at her own screen before she answers. She sends you the picture only when you ask to see it. A task waiting in the queue can be <b>pushed to a helper</b> that starts right away.</p>
       </div>
       <div class="win anim tl sc-tri" style="--dur:16s" aria-hidden="true">
         <div class="win-bar"><span class="pill dots">◢◣·◖</span><span class="pill">Smart interrupts</span><span class="min"></span></div>
@@ -160,7 +162,7 @@
             <div class="lanes4">
               <div class="lane4 chg ph" style="--a:0"><b>CHANGE</b><p>Stops the run and redoes only what your change touches.</p></div>
               <div class="lane4 can ph" style="--a:25"><b>CANCEL</b><p>Stops the run and its background jobs, then reports what is done and what is not.</p></div>
-              <div class="lane4 cht ph" style="--a:50"><b>QUESTION</b><p>A quick helper answers. The work is not touched.</p></div>
+              <div class="lane4 cht ph" style="--a:50"><b>QUESTION</b><p>A quick helper answers, looking at her screen if needed. The work is not touched.</p></div>
               <div class="lane4 new ph" style="--a:75"><b>NEW WORK</b><p>Goes in the queue, or a helper does it alongside.</p></div>
             </div>
           </div>
@@ -226,7 +228,17 @@
           <div class="scr"><span class="w w1"></span><span class="w w2"></span><span class="dockb"><i></i><i></i><i></i></span><span class="cur"></span></div>
         </div>
         <h3>A live desktop</h3>
-        <p>A full Linux desktop runs inside the Control Room. When a job needs a real app, such as a 3D editor, she <b>opens it there</b> and you can watch or take the mouse.</p>
+        <p>A full Linux desktop runs inside the Control Room. When a job needs a real app, such as a 3D editor, she <b>opens it there</b> and you can watch, hear it or take the mouse. Turn it off and it stays off.</p>
+      </div>
+      <div class="tile">
+        <div class="mini anim m-sys" aria-hidden="true">
+          <div class="meter"><span>CPU</span><i class="seg"><u style="--w:34%"></u></i></div>
+          <div class="meter"><span>RAM</span><i class="seg"><u style="--w:58%"></u></i></div>
+          <div class="meter"><span>DISK</span><i class="seg"><u style="--w:54%"></u></i></div>
+          <div class="trow">Chrome · 1.3 GB<span class="endk">END</span></div>
+        </div>
+        <h3>System page</h3>
+        <p>A task manager for her side of the PC: CPU, RAM, graphics, network and storage, live. <b>End a program</b> from the list (her own parts are locked), or open a folder to see what fills the disk and ask her what is safe to clean up.</p>
       </div>
       <div class="tile">
         <div class="mini anim m-browser" aria-hidden="true">

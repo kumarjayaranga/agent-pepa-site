@@ -293,6 +293,7 @@ p { max-width: 62ch; }
 /* files, skills */
 .frow, .trow { display: flex; align-items: center; gap: 8px; min-width: 0; color: var(--text); }
 .frow em { margin-left: auto; font-style: normal; color: var(--dim); }
+.trow .endk { margin-left: auto; font-weight: 700; letter-spacing: .12em; padding: 2px 7px; color: #ffd0d5; border: 1px solid rgba(244, 63, 94, .6); background: rgba(244, 63, 94, .12); border-radius: 3px; }
 .frow .wave { margin-left: auto; color: var(--cyan); height: 14px; }
 .fi { width: 12px; height: 14px; background: var(--frame); clip-path: polygon(0 0, 65% 0, 100% 28%, 100% 100%, 0 100%); flex: none; }
 .fi.a { background: var(--cyan); } .fi.p { background: var(--gold); }
